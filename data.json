@@ -1,6 +1,12 @@
 {
   "stories": [],
-  "albums": [],
+  "albums": [
+    {
+      "id": "1798462455283",
+      "title": "TOUR ✨",
+      "photos": []
+    }
+  ],
   "active": true,
   "welcome": "Welcome",
   "name": "ROMAN AHAMED",
