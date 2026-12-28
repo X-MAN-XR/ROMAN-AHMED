@@ -1,1 +1,24 @@
-{"stories":[],"albums":[]}
+{
+  "stories": [],
+  "albums": [],
+  "active": true,
+  "welcome": "Welcome",
+  "name": "ROMAN AHAMED",
+  "bio": "➪ 𝐋𝐢𝐟𝐞 𝐈𝐬 𝐆𝐚𝐦𝐞 🎭\n\n➪ 𝐏𝐥𝐚𝐲 𝐓𝐨 𝐖𝐢𝐧 ❦︎",
+  "subtitle": "ROMAN AHMED PARSONAL PROJECT",
+  "title": "Tap this icon",
+  "years": "5",
+  "followers": "14.2K",
+  "performance": "97.05%",
+  "skills0": "HTML-5: Expert\nCSS-3: Expert\nJavaScript: Standard\nReact: Low\nBootstrap-5: Basic\nGit: Expert",
+  "skills1": "PHP: Low\nMySQL: Low\nFirebase: Standard\nPython: Besic\nNode Js: Standard",
+  "facebook": "https://www.facebook.com/romanahmed099",
+  "instagram": "https://www.instagram.com/unknownperson_099999",
+  "github": "https://github.com/X-MAN-XR",
+  "messenger": "https://www.m.me/lovenotallowxman",
+  "whatsapp": "https://wa.me/8801810894343",
+  "link": "https://wa.me/8801810894343",
+  "profile": "media/1798462255658-675555.jpg",
+  "cover": "media/1798462258570-584394.jpg",
+  "project": "media/1798462260725-553138.jpg"
+}
