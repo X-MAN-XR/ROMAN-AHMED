@@ -5,7 +5,13 @@
       "caption": "Badminton 🏸"
     }
   ],
-  "albums": [],
+  "albums": [
+    {
+      "id": "1798463356172",
+      "title": "Badminton 🏸",
+      "photos": []
+    }
+  ],
   "active": true,
   "welcome": "Welcome",
   "name": "ROMAN AHAMED",
