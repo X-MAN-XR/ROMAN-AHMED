@@ -1,0 +1,38 @@
+.site-welcome{opacity:.8}
+.dhaka-time{text-align:center;font-size:12px;font-variant-numeric:tabular-nums;opacity:.7}
+.profile__border{position:relative;cursor:pointer}
+.profile__border.has-story{background:linear-gradient(45deg,#1877f2,#b23cff)}
+.active-badge{display:flex;justify-content:center;align-items:center;gap:.35rem;font-size:var(--small-font-size);color:#31a24c}
+.active-badge::before{content:"";width:10px;height:10px;border-radius:50%;background:#31a24c}
+.admin-bottom{display:flex;justify-content:center;padding:.5rem 0 1.5rem}
+.admin-bottom .admin-open{background:transparent;color:var(--text-color-light);font-size:11px;padding:.3rem .6rem}
+.admin-panel .admin-check{display:flex;gap:.5rem;align-items:center}
+.admin-panel .admin-check input{width:auto}
+.story-viewer{position:fixed;inset:0;z-index:10000;background:#000;display:flex;align-items:center;justify-content:center}
+.story-viewer img{max-width:min(100%,480px);max-height:100%;object-fit:contain}
+.story-bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px}
+.story-bars i{flex:1;height:3px;border-radius:2px;background:#ffffff44}
+.story-bars i.done{background:#fff}
+.story-bars i.now{background:linear-gradient(#fff,#fff) left/0 100% no-repeat #ffffff44;animation:story 5s linear forwards}
+@keyframes story{to{background-size:100% 100%}}
+.story-close{position:absolute;top:22px;right:14px;border:0;background:none;color:#fff;font-size:2rem;cursor:pointer}
+.story-caption{position:absolute;bottom:24px;left:16px;right:16px;text-align:center;color:#fff;text-shadow:0 1px 4px #000}
+.enter-gate{position:fixed;inset:0;z-index:9000;width:100%;border:0;background:var(--body-color);color:var(--title-color);font-size:1.5rem;cursor:pointer}
+
+.story-reactions{position:absolute;bottom:20px;display:flex;gap:4px}
+.story-reactions button{border:0;border-radius:50%;width:42px;height:42px;font-size:22px;background:#ffffff1f;cursor:pointer}
+.story-reactions button.picked{background:#1877f2;transform:scale(1.15)}
+.header-tools .change-theme{display:block;position:relative;width:60px;height:30px;border-radius:30px;background:linear-gradient(135deg,#8ecbff,#cfe8ff);cursor:pointer;transition:background .3s}
+.header-tools .change-theme::before{content:"☀️";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px #0004;display:grid;place-items:center;font:normal 14px/1 sans-serif;transition:transform .3s}
+.dark-theme .header-tools .change-theme{background:linear-gradient(135deg,#1d1b4b,#6d28d9)}
+.dark-theme .header-tools .change-theme::before{content:"🌙";transform:translateX(30px)}
+.change-theme:focus-visible{outline:2px solid #1877f2;outline-offset:3px}
+.message-form{display:grid;gap:.6rem;max-width:480px;padding-block:2rem}
+.message-form input,.message-form textarea,.admin-panel textarea{width:100%;padding:.8rem;border:1px solid var(--text-color-light);border-radius:.6rem;background:var(--container-color);color:var(--title-color);font:inherit}
+.message-form .button{border:0;cursor:pointer;justify-content:center}
+#message-list span{white-space:pre-wrap;overflow-wrap:anywhere}
+.album-card{cursor:pointer}
+.gallery{position:fixed;inset:0;z-index:9000;overflow:auto;background:#090912;color:#fff;padding:4rem 1rem 1rem;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-content:start}
+.gallery h2{grid-column:1/-1;color:#fff}
+.gallery img{width:100%;border-radius:12px}
+.skills__box .skills__group{width:100%}
